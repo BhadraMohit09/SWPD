@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using JS with HTML</title>
+</head>
+<body>
+    <script>
+        const message = "Hello, World!";
+        console.log(message);
+
+        var number = 42;
+        console.log("The number is: " + number);
+
+        let name = "Mohit";
+        console.log("My name is: " + name);
+
+        let age = 24;
+        console.log("My age is: " + age);
+
+        var number1 = 10;
+        var number2 = 20;
+        var sum = number1 + number2;
+        console.log("The sum of " + number1 + " and " + number2 + " is: " + sum);
+
+        var city = "Jamnagar";
+        if(city === "Jamnagar") {
+            console.log("I live in Jamnagar.");
+        } else {
+            console.log("I live in a different city.");
+        }
+
+        for(var i = 1; i <= 5; i++) {
+            console.log("Iteration: " + i);
+        }
+
+        for(var i = 5; i >= 1; i--) {
+            console.log("Countdown: " + i);
+        }
+
+        alert("This is an alert message!");
+
+        var userName = prompt("Please enter your name:");
+        console.log("Hello, " + userName);
+
+        document.write("<h1>Welcome to my website!</h1>");
+        document.write("<p>This is a paragraph written using JavaScript.</p>");
+        document.write("<p>My name is " + name + " and I am " + age + " years old.</p>");
+
+        var fruits = ["Apple", "Banana", "Orange"];
+        console.log("Fruits array: " + fruits);
+
+        fruits.push("Mango");
+        console.log("Fruits array after adding Mango: " + fruits);
+
+        fruits.pop();
+        console.log("Fruits array after removing last element: " + fruits);
+
+        // Function to calculate the square of a number
+        function square(num) {
+            return num * num;
+        }
+
+        var numberToSquare = 5;
+        var squaredValue = square(numberToSquare);
+
+        console.log("The square of " + numberToSquare + " is: " + squaredValue);
+
+        // Calculator using prompt and alert
+        var num1 = parseFloat(prompt("Enter the first number:"));
+        var num2 = parseFloat(prompt("Enter the second number:"));
+        var operation = prompt("Enter the operation (+, -, *, /):");
+
+        var result;
+        if(operation === "+") {
+            result = num1 + num2;
+        } else if(operation === "-") {
+            result = num1 - num2;
+        } else if(operation === "*") {
+            result = num1 * num2;
+        } else if(operation === "/") {
+            result = num1 / num2;
+        } else {
+            alert("Invalid operation!");
+        }
+        alert("The result is: " + result);
+
+        // Maths Functions
+        var numberToRound = 4.7;
+        var roundedValue = Math.round(numberToRound);
+        console.log("The rounded value of " + numberToRound + " is: " + roundedValue);
+
+        var numberToFloor = 4.7;
+        var flooredValue = Math.floor(numberToFloor);
+        console.log("The floored value of " + numberToFloor + " is: " + flooredValue);
+
+        var numberToCeil = 4.2;
+        var ceiledValue = Math.ceil(numberToCeil);
+        console.log("The ceiled value of " + numberToCeil + " is: " + ceiledValue);
+
+        // String Functions
+        var sampleString = "Hello, JavaScript!";
+        var stringLength = sampleString.length;
+        console.log("The length of the string '" + sampleString + "' is: " + stringLength);
+
+        var upperCaseString = sampleString.toUpperCase();
+        console.log("The uppercase version of the string is: " + upperCaseString);
+
+        var lowerCaseString = sampleString.toLowerCase();
+        console.log("The lowercase version of the string is: " + lowerCaseString);
+
+        var substring = sampleString.substring(7, 17);
+        console.log("The substring from index 7 to 17 is: " + substring);
+    </script>
+</body>
+</html>
