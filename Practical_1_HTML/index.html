@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--
+        ============================================================
+        <head>
+        ============================================================
+
+        The <head> contains information ABOUT the webpage.
+
+        Information inside <head> is generally not directly
+        displayed as webpage content.
+
+        Common elements placed inside <head>:
+        - <title>
+        - <meta>
+        - <link>
+        - <style>
+        - <script>
+
+        For this learning file, we are using HTML only.
+        Therefore, CSS and JavaScript are intentionally not used.
+    -->
+
+
+    <!--
+        <title>
+
+        Defines the title of the webpage.
+
+        This title is normally displayed on the browser tab.
+    -->
+    <title>Computer Engineering - HTML Learning Page</title>
+
+
+    <!--
+        <meta>
+
+        Provides metadata/information about the webpage.
+
+        charset="UTF-8" tells the browser how to interpret
+        characters used in the webpage.
+    -->
+    <meta charset="UTF-8">
+
+</head>
+
+
+<body>
+
+    <!--
+        ============================================================
+        BODY
+        ============================================================
+
+        <body> contains the actual visible content of the webpage.
+
+        Everything below will be displayed in the browser.
+    -->
+
+
+    <!-- =========================================================
+         1. HEADINGS
+         =========================================================
+
+         HTML provides six levels of headings.
+
+         <h1> = highest/main heading
+         <h2> = second-level heading
+         <h3> = third-level heading
+         <h4> = fourth-level heading
+         <h5> = fifth-level heading
+         <h6> = sixth-level heading
+    -->
+
+
+    <h1>Computer Engineering Department</h1>
+
+    <h2>HTML Learning Page</h2>
+
+    <h3>Unit 3 - Basics of HTML</h3>
+
+    <h4>HTML Tags and Attributes</h4>
+
+    <h5>Basic HTML Examples</h5>
+
+    <h6>Smallest Heading</h6>
+
+
+    <!-- =========================================================
+         2. PARAGRAPH
+         =========================================================
+
+         <p> is used to create a paragraph.
+
+         Every paragraph is written between:
+         <p> and </p>
+    -->
+
+    <h2>Introduction</h2>
+
+    <p>
+        HTML stands for HyperText Markup Language.
+        It is used to create and structure webpages.
+    </p>
+
+    <p>
+        HTML uses different elements to tell the browser
+        how different types of content should be displayed.
+    </p>
+
+
+    <!-- =========================================================
+         3. TEXT FORMATTING / BASIC TEXT ELEMENTS
+         =========================================================
+
+         These are common HTML elements useful for demonstrating
+         how HTML can represent different types of text.
+
+         No CSS is being used here.
+    -->
+
+    <h2>Text Examples</h2>
+
+    <p>
+        This is normal text.
+    </p>
+
+    <p>
+        <b>This text is bold.</b>
+    </p>
+
+    <p>
+        <strong>This is important text.</strong>
+    </p>
+
+    <p>
+        <i>This text is italic.</i>
+    </p>
+
+    <p>
+        <em>This text is emphasized.</em>
+    </p>
+
+    <p>
+        <u>This text is underlined.</u>
+    </p>
+
+    <p>
+        <mark>This text is highlighted.</mark>
+    </p>
+
+    <p>
+        <small>This is smaller text.</small>
+    </p>
+
+    <p>
+        <del>This text has been deleted.</del>
+    </p>
+
+    <p>
+        <ins>This text has been inserted.</ins>
+    </p>
+
+
+    <!-- =========================================================
+         4. SUBSCRIPT
+         =========================================================
+
+         <sub> displays text below the normal text line.
+    -->
+
+    <h2>Subscript</h2>
+
+    <p>
+        Water:
+        H<sub>2</sub>O
+    </p>
+
+    <p>
+        Carbon Dioxide:
+        CO<sub>2</sub>
+    </p>
+
+    
+    <!-- =========================================================
+         5. SUPERSCRIPT
+         =========================================================
+
+         <sup> displays text above the normal text line.
+    -->
+
+    <h2>Superscript</h2>
+
+    <p>
+        x<sup>2</sup> + y<sup>2</sup> = z<sup>2</sup>
+    </p>
+
+    <p>
+        10<sup>3</sup> = 1000
+    </p>
+
+
+    <!-- =========================================================
+         6. LINE BREAK
+         =========================================================
+
+         <br> moves the next content to a new line.
+
+         <br> does not require a closing tag.
+    -->
+
+    <h2>Line Break</h2>
+
+    <p>
+        Computer Engineering<br>
+        Semester 1<br>
+        HTML Practical
+    </p>
+
+
+    <!-- =========================================================
+         7. HORIZONTAL RULE
+         =========================================================
+
+         <hr> represents a thematic break between sections.
+
+         It also does not require a closing tag.
+    -->
+
+    <hr>
+
+
+    <!-- =========================================================
+         8. HTML ATTRIBUTES
+         =========================================================
+
+         Attributes provide additional information about
+         an HTML element.
+
+         General syntax:
+
+         <tag attribute="value">
+    -->
+
+    <h2>HTML Attributes</h2>
+
+    <p title="This is an HTML title attribute">
+        Move the mouse over this paragraph.
+    </p>
+
+
+    <!-- =========================================================
+         9. IMAGE
+         =========================================================
+
+         <img> displays an image.
+
+         Important attributes:
+
+         src    = image location
+         alt    = alternative text
+         width  = image width
+         height = image height
+
+         <img> does not have a closing tag.
+    -->
+
+    <h2>Image</h2>
+
+    <img
+        src="sample.png"
+        alt="Sample College Image"
+        width="400"
+        height="250"
+    >
+
+
+    <!-- =========================================================
+         10. FIGURE AND FIGCAPTION
+         =========================================================
+
+         <figure>
+         Groups an image or other independent content.
+
+         <figcaption>
+         Provides a caption for the figure.
+    -->
+
+    <h2>Figure and Figcaption</h2>
+
+    <figure>
+
+        <img
+            src="sample.png"
+            alt="College Campus"
+            width="400"
+            height="250"
+        >
+
+        <figcaption>
+            Figure 1: College Campus
+        </figcaption>
+
+    </figure>
+
+
+    <!-- =========================================================
+         11. HYPERLINK / ANCHOR
+         =========================================================
+
+         <a> creates a hyperlink.
+
+         href specifies where the link should go.
+
+         target="_blank" opens the link in a new browser tab.
+    -->
+
+    <h2>Hyperlinks</h2>
+
+    <p>
+        <a href="https://www.google.com">
+            Visit Google
+        </a>
+    </p>
+
+    <p>
+        <a
+            href="https://www.w3schools.com/"
+            target="_blank"
+        >
+            Visit W3Schools
+        </a>
+    </p>
+
+    <!-- Link to another webpage/file -->
+    <p>
+        <a href="contact.html">
+            Open Contact Page
+        </a>
+    </p>
+
+
+    <!-- =========================================================
+         12. HTML TABLE
+         =========================================================
+
+         Important table tags:
+
+         <table>     = creates table
+         <caption>   = table title
+         <colgroup>  = groups columns
+         <col>       = represents a column
+         <tr>        = table row
+         <th>        = table heading cell
+         <td>        = table data cell
+    -->
+
+    <h2>Student Marks</h2>
+
+    <table border="1">
+
+        <caption>
+            Student Marks Table
+        </caption>
+
+
+        <!--
+            <colgroup> groups one or more columns.
+        -->
+
+        <colgroup>
+
+            <col>
+            <col>
+            <col>
+            <col>
+
+        </colgroup>
+
+
+        <!-- Table Header Row -->
+
+        <tr>
+
+            <th>Roll No.</th>
+            <th>Name</th>
+            <th>HTML</th>
+            <th>Computer</th>
+
+        </tr>
+
+
+        <!-- Table Data Row -->
+
+        <tr>
+
+            <td>1</td>
+            <td>Rahul</td>
+            <td>85</td>
+            <td>90</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>2</td>
+            <td>Priya</td>
+            <td>90</td>
+            <td>88</td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>3</td>
+            <td>Amit</td>
+            <td>78</td>
+            <td>82</td>
+
+        </tr>
+
+    </table>
+
+
+    <!-- =========================================================
+         13. ORDERED LIST
+         =========================================================
+
+         <ol> creates an ordered/numbered list.
+
+         <li> creates an individual list item.
+
+         type can be:
+         1
+         A
+         a
+         I
+         i
+    -->
+
+    <h2>Ordered List</h2>
+
+    <ol>
+
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+
+    </ol>
+
+
+    <h3>Ordered List Using Letters</h3>
+
+    <ol type="A">
+
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+
+    </ol>
+
+
+    <!-- =========================================================
+         14. UNORDERED LIST
+         =========================================================
+
+         <ul> creates an unordered/bulleted list.
+
+         <li> represents each item.
+    -->
+
+    <h2>Unordered List</h2>
+
+    <ul>
+
+        <li>Computer Engineering</li>
+        <li>Mechanical Engineering</li>
+        <li>Civil Engineering</li>
+
+    </ul>
+
+
+    <!-- =========================================================
+         15. DEFINITION LIST
+         =========================================================
+
+         <dl> = Definition List
+         <dt> = Definition Term
+         <dd> = Definition Description
+    -->
+
+    <h2>Definition List</h2>
+
+    <dl>
+
+        <dt>HTML</dt>
+
+        <dd>
+            HTML is used to structure webpages.
+        </dd>
+
+
+        <dt>CSS</dt>
+
+        <dd>
+            CSS is used to style webpages.
+        </dd>
+
+
+        <dt>JavaScript</dt>
+
+        <dd>
+            JavaScript is used to add behaviour and interactivity.
+        </dd>
+
+    </dl>
+
+
+    <!-- =========================================================
+         16. SEMANTIC HTML
+         =========================================================
+
+         Semantic elements clearly describe the purpose
+         of the content they contain.
+
+         <header>
+         <nav>
+         <main>
+         <section>
+         <article>
+         <aside>
+         <footer>
+    -->
+
+
+    <hr>
+
+    <h2>Semantic HTML Elements</h2>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h2>College News Portal</h2>
+
+        <p>
+            Welcome to the Computer Engineering Department.
+        </p>
+
+    </header>
+
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+        <a href="#home">Home</a> |
+
+        <a href="#about">About</a> |
+
+        <a href="#news">News</a> |
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- SECTION -->
+
+        <section id="home">
+
+            <h3>Home</h3>
+
+            <p>
+                This is the main section of our HTML learning page.
+            </p>
+
+        </section>
+
+
+        <section id="about">
+
+            <h3>About Department</h3>
+
+            <p>
+                The Computer Engineering department provides
+                education related to computers and software.
+            </p>
+
+        </section>
+
+
+        <!-- ARTICLE -->
+
+        <section id="news">
+
+            <h3>Latest News</h3>
+
+
+            <article>
+
+                <h4>Annual Sports Day</h4>
+
+                <p>
+                    The annual sports day will be conducted
+                    in the college campus.
+                </p>
+
+            </article>
+
+
+            <article>
+
+                <h4>Technical Festival</h4>
+
+                <p>
+                    Students can participate in various
+                    technical competitions.
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- ASIDE -->
+
+        <aside>
+
+            <h3>Important Information</h3>
+
+            <p>
+                Students should regularly check the
+                department notice board.
+            </p>
+
+        </aside>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <hr>
+
+        <p>
+            Computer Engineering Department
+        </p>
+
+        <p>
+            Academic Year 2026
+        </p>
+
+    </footer>
+
+
+    <!-- =========================================================
+         17. AUDIO
+         =========================================================
+
+         <audio> is used to embed audio content.
+
+         controls displays play/pause and other controls.
+
+         <source> specifies the audio file.
+
+         The browser uses the available supported format.
+    -->
+
+    <hr>
+
+    <h2>Audio</h2>
+
+    <audio controls>
+
+        <source
+            src="audio.mp3"
+            type="audio/mpeg"
+        >
+
+        Your browser does not support the audio element.
+
+    </audio>
+
+
+    <!-- =========================================================
+         18. VIDEO
+         =========================================================
+
+         <video> is used to embed video.
+
+         controls provides video controls.
+
+         width specifies the video width.
+
+         <source> specifies the video file.
+    -->
+
+    <h2>Video</h2>
+
+    <video
+        width="500"
+        controls
+    >
+
+        <source
+            src="video.mp4"
+            type="video/mp4"
+        >
+
+        Your browser does not support the video element.
+
+    </video>
+
+
+    <!-- =========================================================
+         19. EMBED
+         =========================================================
+
+         <embed> can be used to embed external content
+         such as a PDF or other supported resource.
+
+         Example below assumes that notes.pdf exists
+         in the same folder.
+    -->
+
+    <h2>Embed Example</h2>
+
+    <embed
+        src="sample-pdf.pdf"
+        width="600"
+        height="400"
+    >
+
+
+    <!-- =========================================================
+         20. SVG
+         =========================================================
+
+         SVG stands for Scalable Vector Graphics.
+
+         SVG can be written directly inside HTML.
+
+         The following example creates a simple circle.
+    -->
+
+    <h2>SVG Example</h2>
+
+    <svg
+        width="300"
+        height="150"
+    >
+
+        <circle
+            cx="100"
+            cy="75"
+            r="50"
+            fill="lightblue"
+        >
+
+        </circle>
+
+    </svg>
+
+
+    <!-- =========================================================
+         21. HTML FORM
+         =========================================================
+
+         <form> is used to create a form for collecting
+         information from the user.
+
+         Common form elements:
+
+         <label>
+         <input>
+         <textarea>
+         <select>
+         <option>
+         <optgroup>
+         <datalist>
+         <fieldset>
+         <legend>
+         <button>
+    -->
+
+
+    <hr>
+
+    <h2>Student Registration Form</h2>
+
+
+    <form>
+
+
+        <!-- =====================================================
+             FIELDSET
+             =====================================================
+
+             <fieldset> groups related form controls.
+
+             <legend> gives a title to the fieldset.
+        -->
+
+
+        <fieldset>
+
+            <legend>Personal Information</legend>
+
+
+            <!-- LABEL -->
+
+            <label for="fullName">
+                Full Name:
+            </label>
+
+            <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Enter your full name"
+            >
+
+
+            <br><br>
+
+
+            <!-- EMAIL -->
+
+            <label for="email">
+                Email:
+            </label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@gmail.com"
+            >
+
+
+            <br><br>
+
+
+            <!-- PASSWORD -->
+
+            <label for="password">
+                Password:
+            </label>
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+            >
+
+
+            <br><br>
+
+
+            <!-- DATE -->
+
+            <label for="dob">
+                Date of Birth:
+            </label>
+
+            <input
+                type="date"
+                id="dob"
+                name="dob"
+            >
+
+
+            <br><br>
+
+
+            <!-- NUMBER -->
+
+            <label for="age">
+                Age:
+            </label>
+
+            <input
+                type="number"
+                id="age"
+                name="age"
+                min="15"
+                max="100"
+            >
+
+
+            <br><br>
+
+
+            <!-- RADIO BUTTON -->
+
+            <label>
+                Gender:
+            </label>
+
+            <br>
+
+            <input
+                type="radio"
+                id="male"
+                name="gender"
+                value="male"
+            >
+
+            <label for="male">
+                Male
+            </label>
+
+
+            <input
+                type="radio"
+                id="female"
+                name="gender"
+                value="female"
+            >
+
+            <label for="female">
+                Female
+            </label>
+
+
+            <input
+                type="radio"
+                id="other"
+                name="gender"
+                value="other"
+            >
+
+            <label for="other">
+                Other
+            </label>
+
+
+        </fieldset>
+
+
+        <br>
+
+
+        <!-- =====================================================
+             COURSE INFORMATION
+        ====================================================== -->
+
+
+        <fieldset>
+
+            <legend>Course Information</legend>
+
+
+            <!-- SELECT -->
+
+            <label for="course">
+                Select Course:
+            </label>
+
+
+            <select
+                id="course"
+                name="course"
+            >
+
+                <option value="">
+                    -- Select Course --
+                </option>
+
+
+                <!-- OPTGROUP -->
+
+                <optgroup label="Computer Courses">
+
+                    <option value="computer">
+                        Computer Engineering
+                    </option>
+
+                    <option value="cs">
+                        Computer Science
+                    </option>
+
+                </optgroup>
+
+
+                <optgroup label="Other Engineering Courses">
+
+                    <option value="mechanical">
+                        Mechanical Engineering
+                    </option>
+
+                    <option value="civil">
+                        Civil Engineering
+                    </option>
+
+                </optgroup>
+
+
+            </select>
+
+
+            <br><br>
+
+
+            <!-- DATALIST -->
+
+            <label for="city">
+                City:
+            </label>
+
+            <input
+                list="cities"
+                id="city"
+                name="city"
+                placeholder="Select or type city"
+            >
+
+
+            <datalist id="cities">
+
+                <option value="Jamnagar">
+                <option value="Rajkot">
+                <option value="Ahmedabad">
+                <option value="Surat">
+                <option value="Vadodara">
+
+            </datalist>
+
+
+        </fieldset>
+
+
+        <br>
+
+
+        <!-- =====================================================
+             SKILLS
+        ====================================================== -->
+
+
+        <fieldset>
+
+            <legend>Technical Skills</legend>
+
+
+            <!-- CHECKBOX -->
+
+            <input
+                type="checkbox"
+                id="html"
+                name="skills"
+                value="HTML"
+            >
+
+            <label for="html">
+                HTML
+            </label>
+
+
+            <br>
+
+
+            <input
+                type="checkbox"
+                id="css"
+                name="skills"
+                value="CSS"
+            >
+
+            <label for="css">
+                CSS
+            </label>
+
+
+            <br>
+
+
+            <input
+                type="checkbox"
+                id="javascript"
+                name="skills"
+                value="JavaScript"
+            >
+
+            <label for="javascript">
+                JavaScript
+            </label>
+
+
+            <br>
+
+
+            <input
+                type="checkbox"
+                id="python"
+                name="skills"
+                value="Python"
+            >
+
+            <label for="python">
+                Python
+            </label>
+
+
+        </fieldset>
+
+
+        <br>
+
+
+        <!-- =====================================================
+             OTHER INPUT TYPES
+        ====================================================== -->
+
+
+        <fieldset>
+
+            <legend>Additional Information</legend>
+
+
+            <!-- TEXT -->
+
+            <label for="website">
+                Website:
+            </label>
+
+            <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://example.com"
+            >
+
+
+            <br><br>
+
+
+            <!-- TELEPHONE -->
+
+            <label for="phone">
+                Mobile Number:
+            </label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+            >
+
+
+            <br><br>
+
+
+            <!-- FILE -->
+
+            <label for="photo">
+                Upload Photo:
+            </label>
+
+            <input
+                type="file"
+                id="photo"
+                name="photo"
+            >
+
+
+            <br><br>
+
+
+            <!-- COLOR -->
+
+            <label for="color">
+                Favourite Color:
+            </label>
+
+            <input
+                type="color"
+                id="color"
+                name="color"
+            >
+
+
+            <br><br>
+
+
+            <!-- RANGE -->
+
+            <label for="experience">
+                HTML Skill Level:
+            </label>
+
+            <input
+                type="range"
+                id="experience"
+                name="experience"
+                min="0"
+                max="10"
+            >
+
+
+        </fieldset>
+
+
+        <br>
+
+
+        <!-- =====================================================
+             TEXTAREA
+             ======================================================
+
+             <textarea> is used when the user needs to enter
+             multiple lines of text.
+        -->
+
+
+        <label for="address">
+            Address:
+        </label>
+
+        <br>
+
+        <textarea
+            id="address"
+            name="address"
+            rows="5"
+            cols="40"
+            placeholder="Enter your address"
+        ></textarea>
+
+
+        <br><br>
+
+
+        <label for="message">
+            Message:
+        </label>
+
+        <br>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            placeholder="Enter your message"
+        ></textarea>
+
+
+        <br><br>
+
+
+        <!-- =====================================================
+             FORM BUTTONS
+        ====================================================== -->
+
+
+        <!--
+            type="submit"
+
+            Submits the form data.
+        -->
+
+        <input
+            type="submit"
+            value="Register"
+        >
+
+
+        <!--
+            type="reset"
+
+            Clears/resets the form fields.
+        -->
+
+        <input
+            type="reset"
+            value="Reset"
+        >
+
+
+        <!--
+            <button>
+
+            Another way to create a button.
+        -->
+
+        <button type="submit">
+            Submit Form
+        </button>
+
+
+        <button type="reset">
+            Clear Form
+        </button>
+
+
+    </form>
+
+
+    <!-- =========================================================
+         22. FORM INPUT TYPES - QUICK REFERENCE
+         =========================================================
+
+         The following are commonly used input types:
+
+         text
+         password
+         email
+         date
+         number
+         radio
+         checkbox
+         file
+         url
+         tel
+         color
+         range
+         submit
+         reset
+
+         General syntax:
+
+         <input type="type">
+    -->
+
+
+    <hr>
+
+    <h2>HTML Form Input Types</h2>
+
+
+    <table border="1">
+
+        <caption>
+            Common Input Types
+        </caption>
+
+
+        <tr>
+
+            <th>Input Type</th>
+            <th>Purpose</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>text</td>
+
+            <td>
+                Used to enter normal text.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>email</td>
+
+            <td>
+                Used to enter an email address.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>password</td>
+
+            <td>
+                Used to enter a password.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>date</td>
+
+            <td>
+                Used to select a date.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>radio</td>
+
+            <td>
+                Used when the user should select one option
+                from a group.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>checkbox</td>
+
+            <td>
+                Used when the user can select multiple options.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>file</td>
+
+            <td>
+                Used to select a file from the computer.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>submit</td>
+
+            <td>
+                Used to submit the form.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>reset</td>
+
+            <td>
+                Used to clear/reset form values.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+    <!-- =========================================================
+         23. FORM ATTRIBUTES / PROPERTIES
+         =========================================================
+
+         Some commonly used form-related attributes:
+
+         id
+         name
+         value
+         placeholder
+         required
+         disabled
+         readonly
+         min
+         max
+         maxlength
+         minlength
+         checked
+         selected
+         multiple
+
+         Examples are shown below.
+    -->
+
+
+    <hr>
+
+    <h2>Common Form Attributes</h2>
+
+
+    <form>
+
+
+        <!-- placeholder -->
+
+        <label for="username">
+            Username:
+        </label>
+
+        <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter username"
+        >
+
+
+        <br><br>
+
+
+        <!-- required -->
+
+        <label for="requiredEmail">
+            Email:
+        </label>
+
+        <input
+            type="email"
+            id="requiredEmail"
+            name="requiredEmail"
+            required
+        >
+
+
+        <br><br>
+
+
+        <!-- readonly -->
+
+        <label for="studentCode">
+            Student Code:
+        </label>
+
+        <input
+            type="text"
+            id="studentCode"
+            name="studentCode"
+            value="DI01C00141"
+            readonly
+        >
+
+
+        <br><br>
+
+
+        <!-- disabled -->
+
+        <label for="disabledField">
+            Disabled Field:
+        </label>
+
+        <input
+            type="text"
+            id="disabledField"
+            value="This field is disabled"
+            disabled
+        >
+
+
+        <br><br>
+
+
+        <!-- maxlength -->
+
+        <label for="shortText">
+            Maximum 20 Characters:
+        </label>
+
+        <input
+            type="text"
+            id="shortText"
+            name="shortText"
+            maxlength="20"
+        >
+
+
+        <br><br>
+
+
+        <!-- min and max -->
+
+        <label for="marks">
+            Marks:
+        </label>
+
+        <input
+            type="number"
+            id="marks"
+            name="marks"
+            min="0"
+            max="100"
+        >
+
+
+        <br><br>
+
+
+        <!-- checked -->
+
+        <input
+            type="checkbox"
+            id="terms"
+            name="terms"
+            checked
+        >
+
+        <label for="terms">
+            I agree to the terms.
+        </label>
+
+
+        <br><br>
+
+
+        <!-- selected -->
+
+        <label for="semester">
+            Semester:
+        </label>
+
+        <select id="semester" name="semester">
+
+            <option value="1" selected>
+                Semester 1
+            </option>
+
+            <option value="2">
+                Semester 2
+            </option>
+
+            <option value="3">
+                Semester 3
+            </option>
+
+        </select>
+
+
+        <br><br>
+
+
+        <input
+            type="submit"
+            value="Submit"
+        >
+
+    </form>
+
+
+    <!-- =========================================================
+         24. HTML COMMENTS
+         =========================================================
+
+         Comments are not displayed on the webpage.
+
+         Syntax:
+
+         <!-- Comment -->
+
+         They are useful for explaining HTML code.
+    -->
+
+
+    <!-- This is an HTML comment. -->
+
+
+    <!-- =========================================================
+         FINAL TAG REFERENCE
+         =========================================================
+
+         DOCUMENT STRUCTURE
+         ------------------
+         <html>
+         <head>
+         <title>
+         <body>
+
+         TEXT / BASIC CONTENT
+         --------------------
+         <h1> - <h6>
+         <p>
+         <br>
+         <hr>
+         <sub>
+         <sup>
+
+         IMAGES
+         ------
+         <img>
+         <figure>
+         <figcaption>
+
+         LINKS
+         -----
+         <a>
+
+         TABLES
+         ------
+         <table>
+         <caption>
+         <colgroup>
+         <col>
+         <tr>
+         <th>
+         <td>
+
+         LISTS
+         -----
+         <ol>
+         <ul>
+         <li>
+         <dl>
+         <dt>
+         <dd>
+
+         SEMANTIC ELEMENTS
+         -----------------
+         <header>
+         <nav>
+         <main>
+         <section>
+         <article>
+         <aside>
+         <footer>
+
+         MEDIA
+         -----
+         <audio>
+         <video>
+         <source>
+         <embed>
+         <svg>
+         <circle>
+
+         FORMS
+         -----
+         <form>
+         <label>
+         <input>
+         <textarea>
+         <select>
+         <option>
+         <optgroup>
+         <datalist>
+         <fieldset>
+         <legend>
+         <button>
+
+         ========================================================= -->
+
+
+    <hr>
+
+    <footer>
+
+        <p>
+            End of HTML Learning Page
+        </p>
+
+        <p>
+            Unit 3 and Unit 4 HTML Demonstration
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
