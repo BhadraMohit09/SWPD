@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Internal CSS Example</title>
+
+
+    <!--
+        =========================================================
+        INTERNAL CSS
+        =========================================================
+
+        Internal CSS is written inside the <style> tag.
+
+        The <style> tag is normally placed inside <head>.
+
+        CSS syntax:
+
+        selector {
+            property: value;
+        }
+    -->
+
+
+    <style>
+
+        /*
+            Example 1:
+            Element Selector
+
+            This selects all <h1> elements.
+        */
+        body {
+            background-color: rgb(223, 19, 53);
+        }
+
+        h1 {
+            color: blue;
+        }
+
+
+        /*
+            Example 2:
+            Changing paragraph text size.
+
+            This applies to ALL <p> elements.
+        */
+
+        p {
+            font-size: 18px;
+        }
+
+
+        /*
+            Example 3:
+            Text alignment.
+        */
+
+        h2 {
+            text-align: center;
+        }
+
+
+        /*
+            Example 4:
+            Background colour.
+        */
+
+        body {
+            background-color: white;
+        }
+
+        h1 {
+            color: rgb(0, 0, 0);
+        }
+
+        #p1 {
+            color: rgb(0, 0, 0);
+            font-size: 35px;
+            font-style: italic;
+        }
+
+        #p2 {
+            color: rgb(240, 162, 6);
+            font-size: 35px;
+            font-style: italic;
+        }
+
+        h2 {
+            color: orange;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;
+        }
+
+
+        /*
+            Example 5:
+            Multiple CSS properties.
+        */
+
+        h3 {
+            color: green;
+            font-size: 25px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <h1>Internal CSS</h1>
+
+    <p id="p1">
+        In Internal CSS, the CSS is written inside
+        the style tag in the head section.
+    </p>
+
+    <p id="p2">
+        The same CSS rule can be applied to multiple
+        elements on the webpage.
+    </p>
+
+    <h2>
+        Computer Engineering
+    </h2>
+
+    <h3>
+        Welcome to HTML and CSS
+    </h3>
+
+
+    <!--
+        Notice:
+
+        There is NO style="..." inside the HTML elements.
+
+        The styling is controlled from the <style> section
+        in the <head>.
+    -->
+
+
+</body>
+
+</html>

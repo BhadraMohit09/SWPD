@@ -1,0 +1,83 @@
+/*
+    ============================================================
+    EXTERNAL CSS
+    ============================================================
+
+    This file contains only CSS.
+
+    It is connected to fileC.html using:
+
+    <link rel="stylesheet" href="index.css">
+*/
+
+
+/*
+    Example 1:
+    Element selector
+
+    This selects the <h1> element.
+*/
+
+h1 {
+    color: blue;
+}
+
+
+/*
+    Example 2:
+    Styling all paragraphs.
+*/
+
+p {
+    font-size: 18px;
+}
+
+
+/*
+    Example 3:
+    Styling <h2>.
+*/
+
+h2 {
+    color: green;
+    text-align: center;
+}
+
+
+/*
+    Example 4:
+    Styling the body.
+
+    This changes the background colour
+    of the complete webpage.
+*/
+
+body {
+    background-color: lightyellow;
+}
+
+
+/*
+    Example 5:
+    Styling the <div>.
+
+    <div> is used to group related content.
+*/
+
+div {
+    background-color: lightgray;
+    border: 2px solid black;
+    padding: 10px;
+}
+
+
+/*
+    Example 6:
+    Multiple properties can be applied
+    to the same element.
+*/
+
+h3 {
+    color: purple;
+    font-size: 24px;
+}
