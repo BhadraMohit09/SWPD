@@ -1,0 +1,19 @@
+SCRATCH / SNAP PRACTICE  (build at scratch.mit.edu or snap.berkeley.edu)
+
+1. Add two numbers
+   when green flag clicked
+   ask "First number?" and wait -> set a to answer
+   ask "Second number?" and wait -> set b to answer
+   say (join "Sum = " (a + b))
+
+2. Even or odd
+   ask "Number?" and wait
+   if ((answer mod 2) = 0) then say "Even" else say "Odd"
+
+3. Draw a square (Pen extension in Scratch)
+   pen down
+   repeat 4: move 100 steps, turn 90 degrees
+
+4. Table of a number
+   set i to 1
+   repeat 10: say (answer * i) for 1 sec, change i by 1
